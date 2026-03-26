@@ -1,0 +1,18 @@
+{
+  "source_channel_id": "iven_driven",
+  "source_channel_username": "iven_driven",
+  "source_message_id": 41,
+  "source_post_url": "https://t.me/iven_driven/41",
+  "published_at": "2026-03-26T07:06:15Z",
+  "received_at": "2026-03-26T07:06:19Z",
+  "text": "⚡️\nИндия планирует провести саммит БРИКС 12-13 сентября,\n— СМИ.",
+  "caption": "",
+  "full_text": "⚡️\nИндия планирует провести саммит БРИКС 12-13 сентября,\n— СМИ.",
+  "moderation": {
+    "should_post": true,
+    "importance": 7,
+    "final_text": "Индия планирует провести саммит БРИКС 12-13 сентября. Об этом сообщают СМИ."
+  },
+  "media": [],
+  "entities": []
+}

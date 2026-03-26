@@ -1,0 +1,18 @@
+{
+  "source_channel_id": "bbbreaking",
+  "source_channel_username": "bbbreaking",
+  "source_message_id": 227260,
+  "source_post_url": "https://t.me/bbbreaking/227260",
+  "published_at": "2026-03-26T07:10:37Z",
+  "received_at": "2026-03-26T07:27:46Z",
+  "text": "❗️\nApple получила «полный доступ» к модели Gemini от Google в рамках партнёрства с компанией, узнало издание The Information.\nЭто позволяет Apple использовать дистилляцию — обучать на Gemini собственные модели, некоторые из которых достаточно компактны для запуска на смартфоне.",
+  "caption": "",
+  "full_text": "❗️\nApple получила «полный доступ» к модели Gemini от Google в рамках партнёрства с компанией, узнало издание The Information.\nЭто позволяет Apple использовать дистилляцию — обучать на Gemini собственные модели, некоторые из которых достаточно компактны для запуска на смартфоне.",
+  "moderation": {
+    "should_post": true,
+    "importance": 8,
+    "final_text": "Издание The Information сообщает, что Apple получила полный доступ к модели Gemini от Google в рамках партнерства. Это позволит Apple использовать дистилляцию для обучения собственных моделей, включая компактные версии для смартфонов."
+  },
+  "media": [],
+  "entities": []
+}

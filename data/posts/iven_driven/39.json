@@ -1,0 +1,18 @@
+{
+  "source_channel_id": "iven_driven",
+  "source_channel_username": "iven_driven",
+  "source_message_id": 39,
+  "source_post_url": "https://t.me/iven_driven/39",
+  "published_at": "2026-03-26T07:05:22Z",
+  "received_at": "2026-03-26T07:05:28Z",
+  "text": "67676767",
+  "caption": "",
+  "full_text": "67676767",
+  "moderation": {
+    "should_post": false,
+    "importance": 0,
+    "final_text": null
+  },
+  "media": [],
+  "entities": []
+}

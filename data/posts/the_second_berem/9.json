@@ -1,0 +1,23 @@
+{
+  "source_channel_id": "the_second_berem",
+  "source_channel_username": "the_second_berem",
+  "source_message_id": 9,
+  "source_post_url": "https://t.me/the_second_berem/9",
+  "published_at": "2026-03-26T07:08:34Z",
+  "received_at": "2026-03-26T07:27:50Z",
+  "text": "",
+  "caption": "Биткоин рухнул до $89 тысяч.\n@fintex",
+  "full_text": "Биткоин рухнул до $89 тысяч.\n@fintex",
+  "moderation": {
+    "should_post": false,
+    "importance": 1,
+    "final_text": null
+  },
+  "media": [],
+  "entities": [
+    {
+      "type": "mention",
+      "value": "@fintex"
+    }
+  ]
+}

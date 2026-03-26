@@ -13,7 +13,6 @@ __pycache__/
 *.pyo
 
 # local data
-data/
 logs/
 *.log
 
