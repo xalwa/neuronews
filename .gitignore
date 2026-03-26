@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# virtual env
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# local data
+data/
+logs/
+*.log
+
+# vscode local settings
+.vscode/
+
+# system files
+.DS_Store
+Thumbs.db
